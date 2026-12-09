@@ -33,6 +33,9 @@ jobs:
           -DENABLE_TESTS=OFF \
           -DENABLE_SCRIPTING=ON \
           -DENABLE_CCACHE=OFF \
+          -DENABLE_UPDATER=OFF \
+          -DENABLE_NEWS=OFF \
+          -DENABLE_DRM=OFF \
           -DLAF_BACKEND=skia \
           -DSKIA_DIR=$(realpath skia) \
           -DSKIA_LIBRARY_DIR=$(realpath skia/out/Release-x64)
